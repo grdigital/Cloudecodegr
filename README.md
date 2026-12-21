@@ -64,7 +64,7 @@ Tudo é do projeto: abrir uma sessão do Claude Code nesta pasta já carrega tud
 | | Hormozi Audit | viclaranja/hormozi-ai-skill | skills |
 | | Wondel Skills | wondelai/skills | skills |
 | | Twenty CRM | twentyhq/twenty | precisa de instância própria |
-| | Shopify | Shopify/dev-mcp | MCP `shopify-dev` |
+| | Shopify | Shopify/dev-mcp | removido a pedido |
 | 10 Experts | LLM Council | karpathy/llm-council | é um app web, não skill; use a Council Skill |
 | | Council Skill | aiwithremy/claude-skills-llm-council | skill |
 | | Hormozi Skills | alexsmedile/hormozi-skills | skills |

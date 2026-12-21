@@ -4984,14 +4984,6 @@
       "source": "AgriciDaniel/claude-seo",
       "sourceType": "github"
     },
-    "seo-shopify": {
-      "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
-      "computedHash": "906d37f346dcdc6881bcdc7b27d66022708589cba1cba4aba8fad393d3f6d386",
-      "installMode": "copy",
-      "skillPath": "skills/seo-shopify/SKILL.md",
-      "source": "AgriciDaniel/claude-seo",
-      "sourceType": "github"
-    },
     "seo-sitemap": {
       "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
       "computedHash": "1dd0fc240329e693075c791e0e60d30d5fe32ef18e173189d248fe3814950c59",
