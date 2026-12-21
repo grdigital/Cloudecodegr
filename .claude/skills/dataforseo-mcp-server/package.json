@@ -1,0 +1,62 @@
+{
+  "name": "dataforseo-mcp-server",
+  "version": "3.1.6",
+  "description": "CLI and MCP server for DataForSEO API — browse documentation and make authenticated API requests",
+  "type": "module",
+  "bin": {
+    "dataforseo-mcp-server": "./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dataforseo/mcp-server-typescript.git"
+  },
+  "homepage": "https://github.com/dataforseo/mcp-server-typescript#readme",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "dev:cli": "tsx src/index.ts --cli",
+    "dev:mcp": "tsx src/index.ts",
+    "dev:mcp:http": "tsx src/index.ts --mode http",
+    "start": "node dist/index.js",
+    "start:mcp": "node dist/index.js",
+    "start:mcp:http": "node dist/index.js --mode http",
+    "worker:prebuild": "node scripts/generate-worker-version.cjs && node -e \"try{require('fs').unlinkSync('src/worker/worker-configuration.d.ts')}catch{}\" && wrangler types ./src/worker/worker-configuration.d.ts",
+    "worker:build": "npm run worker:prebuild && tsc --project tsconfig.worker.json",
+    "worker:dev": "npm run worker:build && wrangler dev",
+    "worker:deploy": "npm run worker:build && wrangler deploy",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "SKILL.md"
+  ],
+  "keywords": [
+    "dataforseo",
+    "seo",
+    "api",
+    "cli",
+    "mcp",
+    "llm",
+    "cloudflare",
+    "workers"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "agents": "^0.31.0",
+    "commander": "^15.0.0",
+    "express": "^5.2.1",
+    "wrangler": "^4.125.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260821.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

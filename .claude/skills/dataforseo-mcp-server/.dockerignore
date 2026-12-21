@@ -1,0 +1,54 @@
+# Node modules
+node_modules
+npm-debug.log*
+
+# Build output (will be generated during build)
+build
+dist
+.wrangler
+.wrangler-dry-run
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs
+logs
+*.log
+
+# Test files
+test
+tests
+*.test.*
+*.spec.*
+
+# Coverage
+coverage
+.nyc_output
+
+# Temporary files
+.tmp
+tmp
